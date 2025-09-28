@@ -1,0 +1,162 @@
+knowledge_bank:
+  # Raw achievements and experiences organized for easy parsing
+  experience_achievements:
+    # Example: company_role_identifier
+    example_company_position:
+      # Group achievements by type for better organization
+      technical_achievements:
+        - text: ""
+          technologies: []
+          domains: []
+          metrics: []
+          impact_level: ""  # high, medium, low
+        
+        - text: ""
+          technologies: []
+          domains: []
+          metrics: []
+          impact_level: ""
+      
+      leadership_achievements:
+        - text: ""
+          technologies: []
+          domains: []
+          metrics: []
+          impact_level: ""
+      
+      # Add more achievement categories as needed
+      # Examples: security_achievements, research_achievements, etc.
+
+  # Project portfolio with detailed breakdowns
+  projects:
+    # Example: project_identifier
+    example_project:
+      name: ""
+      timeline: ""
+      type: ""  # personal, academic, professional
+      summary: ""
+      technologies: []
+      domains: []
+      
+      achievements:
+        - text: ""
+          metrics: []
+          impact_level: ""
+        
+        - text: ""
+          metrics: []
+          impact_level: ""
+
+  # Comprehensive skills taxonomy
+  technical_skills:
+    programming_languages:
+      expert:
+        - name: ""
+          experience_years: 0
+          contexts: []
+      
+      advanced:
+        - name: ""
+          experience_years: 0
+          contexts: []
+      
+      intermediate:
+        - name: ""
+          experience_years: 0
+          contexts: []
+
+    frameworks_libraries:
+      frontend:
+        - name: ""
+          proficiency: ""  # expert, advanced, intermediate, beginner
+          contexts: []
+      
+      backend:
+        - name: ""
+          proficiency: ""
+          contexts: []
+      
+      data_ml:
+        - name: ""
+          proficiency: ""
+          contexts: []
+      
+      cloud_devops:
+        - name: ""
+          proficiency: ""
+          contexts: []
+
+  # Coursework organized by relevance domains
+  academic_coursework:
+    core_cs:
+      - course: ""
+        relevance_keywords: []
+    
+    specialized:
+      - course: ""
+        relevance_keywords: []
+
+  # Soft skills with demonstration contexts
+  soft_skills:
+    - skill: ""
+      demonstration_contexts: []
+      relevance_keywords: []
+
+# Metadata for Claude processing
+processing_guidelines:
+  selection_strategy:
+    primary_factors:
+      - keyword_relevance: 0.4  # Match job description keywords
+      - impact_level: 0.3       # Prioritize high-impact achievements
+      - recency: 0.2           # Prefer recent experiences
+      - quantified_results: 0.1 # Favor measurable outcomes
+  
+  formatting_rules:
+    bullet_points:
+      - "Start with strong action verbs"
+      - "Include specific metrics when available"
+      - "Keep to 1-2 lines maximum"
+      - "Focus on achievements, not just responsibilities"
+    
+    skill_selection:
+      - "Match exact keywords from job posting first"
+      - "Include complementary skills that show breadth"
+      - "Balance technical depth with relevant breadth"
+  
+  content_adaptation:
+    - "Adapt language to match job posting tone (startup vs enterprise)"
+    - "Emphasize relevant domain experience (fintech, defense, etc.)"
+    - "Scale technical complexity to match seniority level"
+
+# Template Instructions for Data Entry:
+# 
+# EXPERIENCE ACHIEVEMENTS:
+# - Create a section for each role using format: company_position_identifier
+# - Group achievements by type (technical, leadership, etc.)
+# - Each achievement should include:
+#   * text: The actual accomplishment description
+#   * technologies: Technical skills demonstrated
+#   * domains: Areas of expertise (e.g., "cybersecurity", "machine learning")
+#   * metrics: Quantifiable results (e.g., "40% improvement", "1M+ users")
+#   * impact_level: high/medium/low based on significance
+#
+# PROJECTS:
+# - Use descriptive project identifiers
+# - Include timeline, type, and comprehensive technology lists
+# - Focus on achievements with measurable outcomes
+#
+# TECHNICAL SKILLS:
+# - Organize by proficiency level (expert, advanced, intermediate)
+# - Include years of experience and specific contexts of use
+# - Group frameworks/libraries by category for easier selection
+#
+# SOFT SKILLS:
+# - Include specific examples of how each skill was demonstrated
+# - Add keywords that might appear in job descriptions
+#
+# ACHIEVEMENT WRITING TIPS:
+# - Start with strong action verbs (Architected, Implemented, Led, Optimized)
+# - Include specific metrics and quantifiable results
+# - Focus on impact and outcomes, not just activities
+# - Use technical terms that would appear in job postings
+# - Keep descriptions concise but comprehensive
